@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Discover Campus Connect events and membership.">
+
+  <title>Events & Membership | Campus Connect</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+
+  <div class="container nav-wrap">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark">CC</span>
+      <span class="brand-name">CAMPUS<span>CONNECT</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primary-nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="events.html">Events</a>
+      <a href="#membership">Membership</a>
+      <a href="index.html#about">About</a>
+    </nav>
+
+    <div class="nav-actions">
+
+      <button class="theme-toggle" type="button"
+        aria-label="Switch colour theme">◐</button>
+
+      <a class="button button-small" href="#membership">
+        Join the community ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</header>
+
+<main id="main">
+
+  <!-- PAGE INTRODUCTION -->
+  <section class="page-hero">
+
+    <div class="container page-hero-content">
+
+      <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        THE CAMPUS CONNECT CALENDAR
+      </p>
+
+      <h1>
+        Make room for<br>
+        <em>something memorable.</em>
+      </h1>
+
+      <p>
+        From practical workshops to community meet-ups,
+        find an experience that inspires your next move.
+      </p>
+
+      <div class="page-hero-meta">
+        <span>EVENTS & EXPERIENCES</span>
+        <span>2026 / 2027</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EVENTS SECTION -->
+  <section class="section events-section">
+
+    <div class="container">
+
+      <div class="section-heading events-heading">
+
+        <div>
+
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            WHAT'S ON
+          </p>
+
+          <h2>
+            Find your <em>next experience.</em>
+          </h2>
+
+        </div>
+
+        <p>
+          Explore the sample programme below.
+          Dates and details can be updated by your association.
+        </p>
+
+      </div>
+
+      <!-- EVENT FILTER BUTTONS -->
+      <div class="filter-bar" role="group"
+        aria-label="Filter events by category">
+
+        <span>FILTER BY</span>
+
+        <button class="filter-button active"
+          type="button"
+          data-filter="all"
+          aria-pressed="true">
+          All events
+        </button>
+
+        <button class="filter-button"
+          type="button"
+          data-filter="learning"
+          aria-pressed="false">
+          Learning
+        </button>
+
+        <button class="filter-button"
+          type="button"
+          data-filter="community"
+          aria-pressed="false">
+          Community
+        </button>
+
+        <button class="filter-button"
+          type="button"
+          data-filter="leadership"
+          aria-pressed="false">
+          Leadership
+        </button>
+
+      </div>
+
+      <!-- EVENT CARDS -->
+      <div class="event-grid" id="event-grid">
+
+        <article class="event-card" data-category="learning">
+
+          <div class="event-visual visual-one">
+
+            <span class="event-tag">LEARNING</span>
+            <span class="visual-letter">01</span>
+
+            <span class="visual-caption">
+              THINK<br>FORWARD.
+            </span>
+
+          </div>
+
+          <div class="event-info">
+
+            <div class="event-date">
+              <strong>18</strong>
+              <span>JAN<br>2027</span>
+            </div>
+
+            <div class="event-details">
+
+              <h3>Skills for the Future</h3>
+
+              <p>
+                A practical session on communication,
+                digital skills and preparing for new opportunities.
+              </p>
+
+              <span class="event-meta">
+                09:00 AM · Main Seminar Room
+              </span>
+
+            </div>
+
+          </div>
+
+        </article>
+
+        <article class="event-card" data-category="community">
+
+          <div class="event-visual visual-two">
+
+            <span class="event-tag">COMMUNITY</span>
+            <span class="visual-letter">02</span>
+
+            <span class="visual-caption">
+              MEET.<br>CONNECT.
+            </span>
+
+          </div>
+
+          <div class="event-info">
+
+            <div class="event-date">
+              <strong>24</strong>
+              <span>JAN<br>2027</span>
+            </div>
+
+            <div class="event-details">
+
+              <h3>Campus Connect Mixer</h3>
+
+              <p>
+                Meet fellow students, share ideas and
+                build friendships in a relaxed setting.
+              </p>
+
+              <span class="event-meta">
+                02:00 PM · Student Centre
+              </span>
+
+            </div>
+
+          </div>
+
+        </article>
+
+        <article class="event-card" data-category="leadership">
+
+          <div class="event-visual visual-three">
+
+            <span class="event-tag">LEADERSHIP</span>
+            <span class="visual-letter">03</span>
+
+            <span class="visual-caption">
+              LEAD WITH<br>PURPOSE.
+            </span>
+
+          </div>
+
+          <div class="event-info">
+
+            <div class="event-date">
+              <strong>06</strong>
+              <span>FEB<br>2027</span>
+            </div>
+
+            <div class="event-details">
+
+              <h3>Student Leadership Forum</h3>
+
+              <p>
+                Discuss responsible leadership, teamwork
+                and positive change on campus.
+              </p>
+
+              <span class="event-meta">
+                10:00 AM · Conference Hall
+              </span>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="empty-state" hidden>
+        No events match this category yet.
+      </p>
+
+      <p class="demo-note">
+        Note: These are sample events for the capstone
+        demonstration. Confirm actual dates, venues and
+        activities with the association before publishing.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- MEMBERSHIP SECTION -->
+  <section class="membership-section" id="membership">
+
+    <div class="container membership-grid">
+
+      <div class="membership-copy">
+
+        <p class="eyebrow eyebrow-light">
+          <span class="eyebrow-line"></span>
+          GET INVOLVED
+        </p>
+
+        <h2>
+          Your community.<br>
+          <em>Your opportunity.</em>
+        </h2>
+
+        <p>
+          Interested in becoming part of Campus Connect?
+          Complete the form and let us know how you would
+          like to participate.
+        </p>
+
+        <div class="membership-points">
+
+          <span>✦ Meet like-minded students</span>
+          <span>✦ Take part in campus activities</span>
+          <span>✦ Develop skills and confidence</span>
+
+        </div>
+
+      </div>
+
+      <!-- REGISTRATION FORM -->
+      <form class="membership-form"
+        id="membership-form"
+        novalidate>
+
+        <div class="form-heading">
+
+          <span>01 / MEMBERSHIP INTEREST</span>
+
+          <h3>Let's get to know you.</h3>
+
+          <p>Fields marked with * are required.</p>
+
+        </div>
+
+        <div class="form-row">
+
+          <div class="form-field">
+
+            <label for="full-name">Full name *</label>
+
+            <input
+              id="full-name"
+              name="fullName"
+              type="text"
+              placeholder="e.g. Ama Mensah"
+              required
+              minlength="2">
+
+            <small class="field-error" id="name-error"></small>
+
+          </div>
+
+          <div class="form-field">
+
+            <label for="student-email">Email address *</label>
+
+            <input
+              id="student-email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              required>
+
+            <small class="field-error" id="email-error"></small>
+
+          </div>
+
+        </div>
+
+        <div class="form-row">
+
+          <div class="form-field">
+
+            <label for="programme">
+              Programme / Department *
+            </label>
+
+            <input
+              id="programme"
+              name="programme"
+              type="text"
+              placeholder="Your programme"
+              required>
+
+            <small class="field-error"
+              id="programme-error"></small>
+
+          </div>
+
+          <div class="form-field">
+
+            <label for="year">Year of study *</label>
+
+            <select id="year" name="year" required>
+
+              <option value="">Select year</option>
+              <option>Level 100</option>
+              <option>Level 200</option>
+              <option>Level 300</option>
+              <option>Level 400</option>
+              <option>Other</option>
+
+            </select>
+
+            <small class="field-error" id="year-error"></small>
+
+          </div>
+
+        </div>
+
+        <div class="form-field">
+
+          <label for="interest">
+            How would you like to contribute?
+          </label>
+
+          <select id="interest" name="interest">
+
+            <option value="">Choose an area (optional)</option>
+            <option>Events and planning</option>
+            <option>Publicity and communication</option>
+            <option>Volunteering and outreach</option>
+            <option>Learning and workshops</option>
+            <option>Not sure yet</option>
+
+          </select>
+
+        </div>
+
+        <div class="form-field">
+
+          <label for="message">A short message (optional)</label>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="3"
+            placeholder="Tell us what interests you..."></textarea>
+
+        </div>
+
+        <label class="consent">
+
+          <input type="checkbox" id="consent" required>
+
+          <span>
+            I agree that the association may contact me
+            about membership. *
+          </span>
+
+        </label>
+
+        <small class="field-error" id="consent-error"></small>
+
+        <button class="button form-submit" type="submit">
+          Submit interest →
+        </button>
+
+        <p class="form-status"
+          id="form-status"
+          role="status"
+          aria-live="polite"></p>
+
+        <p class="privacy-note">
+          Demonstration form: information is checked in your
+          browser only and is not sent to a server.
+        </p>
+
+      </form>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+  <div class="container footer-top">
+
+    <a class="brand brand-footer" href="index.html">
+      <span class="brand-mark">CC</span>
+      <span class="brand-name">CAMPUS<span>CONNECT</span></span>
+    </a>
+
+    <p>Connecting students. Creating possibilities.</p>
+
+    <a class="back-top" href="#main">BACK TO TOP ↑</a>
+
+  </div>
+
+  <div class="container footer-bottom">
+
+    <span>
+      © 2026 Campus Connect Student Association.
+      Student project demonstration.
+    </span>
+
+    <span>LEARN • LEAD • BELONG</span>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
